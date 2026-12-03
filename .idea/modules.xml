@@ -5,6 +5,7 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/authentication-service.iml" filepath="$PROJECT_DIR$/.idea/authentication-service.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/message-service.iml" filepath="$PROJECT_DIR$/.idea/message-service.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/vm8-monitoring-service.iml" filepath="$PROJECT_DIR$/.idea/vm8-monitoring-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/vm8-monitoring-service@1.iml" filepath="$PROJECT_DIR$/.idea/vm8-monitoring-service@1.iml" />
     </modules>
   </component>
 </project>
