@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/audit-service.iml" filepath="$PROJECT_DIR$/.idea/audit-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/authentication-service.iml" filepath="$PROJECT_DIR$/.idea/authentication-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/chat_mensaje3.iml" filepath="$PROJECT_DIR$/.idea/chat_mensaje3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/encryption-service.iml" filepath="$PROJECT_DIR$/.idea/encryption-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/gateway-service.iml" filepath="$PROJECT_DIR$/.idea/gateway-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/message-service.iml" filepath="$PROJECT_DIR$/.idea/message-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/oracle-database-subsystem.iml" filepath="$PROJECT_DIR$/.idea/oracle-database-subsystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/vm8-monitoring-service.iml" filepath="$PROJECT_DIR$/.idea/vm8-monitoring-service.iml" />
+    </modules>
+  </component>
+</project>
