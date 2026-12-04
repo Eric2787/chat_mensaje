@@ -1,5 +1,0 @@
-.venv/
-.env
-.env.save
-.pytest_cache/
-__pycache__/
