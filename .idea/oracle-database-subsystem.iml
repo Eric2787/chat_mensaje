@@ -3,7 +3,9 @@
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$/database/proyectodescomp2/oracle_database_19c">
       <sourceFolder url="file://$MODULE_DIR$/database/proyectodescomp2/oracle_database_19c/src" />
+      <excludeFolder url="file://$MODULE_DIR$/database/proyectodescomp2/oracle_database_19c/.venv" />
     </content>
+    <orderEntry type="jdk" jdkName="~/PycharmProjects/chat_mensaje3/database/proyectodescomp2/oracle_database_19c/.venv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
