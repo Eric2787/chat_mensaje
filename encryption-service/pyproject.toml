@@ -1,0 +1,14 @@
+[project]
+name = "encryption-service"
+version = "1.0.0"
+requires-python = ">=3.15"
+dependencies = [
+  "fastapi>=0.162.3", "pydantic>=2.14.0", "pydantic-settings>=2.8",
+  "uvicorn[standard]>=0.34", "cryptography>=44.0", "oracledb>=3.0",
+  "structlog>=25.1", "httpx>=0.28"
+]
+[project.optional-dependencies]
+test = ["pytest>=8.3", "pytest-asyncio>=0.25", "pytest-cov>=6.0"]
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+pythonpath = ["src"]
